@@ -4,3 +4,9 @@
 [submodule "plugin-api"]
 	path = plugin-api
 	url = git@github.com:pilgrimagesoftware/fulltime-plugin-api.git
+[submodule "sportdbdev"]
+	path = sportdbdev
+	url = git@github.com:pilgrimagesoftware/FullTime-Lib-SportDBDev.git
+[submodule "thesportsdbcom"]
+	path = thesportsdbcom
+	url = git@github.com:pilgrimagesoftware/FullTime-Lib-TheSportsDBCom.git
